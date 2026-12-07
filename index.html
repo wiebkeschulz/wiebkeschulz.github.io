@@ -47,6 +47,8 @@ a{color:var(--teal);text-underline-offset:3px}
       <a href="#about">About</a>
       <a href="#projects">Projects</a>
       <a href="#publications">Publications</a>
+      <a href="#media">Media</a>
+      <a href="#teaching">Teaching</a>
       <a href="#cv">CV</a>
       <a href="#group">Research group</a>
       <a href="#contact">Contact</a>
@@ -68,7 +70,7 @@ a{color:var(--teal);text-underline-offset:3px}
     <figure class="photo"><img src="img/portrait.jpg" alt="Portrait of Wiebke Schulz" width="640" height="800"></figure>
     <div>
       <h1>Wiebke Schulz</h1>
-      <p class="role">Assistant Professor (Junior Professor) of Sociology of Inequality and Social Structure Analysis, SOCIUM Research Center on Inequality and Social Policy, University of Bremen</p>
+      <p class="role">Assistant Professor (Junior Professor) of Sociology of Inequality and Social Structure Analysis, SOCIUM Research Center on Inequality and Social Policy, University of Bremen. Co-spokesperson of SOCIUM since 2026.</p>
       <p class="intro">I study how social inequality is produced in work, occupations and families across the life course. My research covers gender and class inequalities in the labour market, job tasks and the division of labour, technological change and artificial intelligence, and the interplay of social background and genetic propensities in education. I work with longitudinal survey data, historical records and computational methods, including natural language processing of job advertisements.</p>
     </div>
   </div>
@@ -130,6 +132,57 @@ a{color:var(--teal);text-underline-offset:3px}
       <button class="chip" data-k="data" aria-pressed="false">Data</button>
     </div>
     <div id="pubs"></div>
+  </div>
+</section>
+
+<style>
+.media{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20em),1fr));gap:24px 40px}
+.media h3{font-size:21px;margin:0 0 8px}
+.media p{margin:0 0 8px}
+.media ul{margin:0;padding-left:1.1em}
+.media li{margin-bottom:6px}
+.lead{max-width:72ch;margin:0 0 28px}
+</style>
+<section class="band ruled" id="media">
+  <div class="wrap">
+    <h2>In the media</h2>
+    <p class="lead">I bring findings on social inequality, work and the life course into public and policy debates through national and international media and through reports for federal ministries.</p>
+    <div class="media">
+      <div>
+        <h3>International media</h3>
+        <p>Research on the job task penalty for motherhood (Schulz &amp; Zoch, <em>Journal of Marriage and Family</em>) was covered by Euronews and syndicated internationally:</p>
+        <ul>
+          <li><a href="https://www.inkl.com/news/gender-inequality-what-happens-to-women-s-jobs-after-children">Gender inequality: What happens to women's jobs after children</a> (English)</li>
+          <li><a href="https://www.msn.com/de-ch/nachrichten/other/karriereknick-nach-der-geburt-die-unsichtbare-mutterschaftsstrafe-im-beruf/ar-AA1T41QU">Karriereknick nach der Geburt: Die unsichtbare Mutterschaftsstrafe im Beruf</a> (German)</li>
+          <li><a href="https://es.finance.yahoo.com/noticias/desigualdad-g%C3%A9nero-afecta-hijos-carrera-225052316.html">Desigualdad de género: cómo afectan los hijos a la carrera</a> (Spanish)</li>
+        </ul>
+      </div>
+      <div>
+        <h3>National press</h3>
+        <p>Findings on social inequality and life-course processes have been reported by Weser-Kurier and buten un binnen (Radio Bremen).</p>
+      </div>
+      <div>
+        <h3>Policy reports</h3>
+        <p>Groh-Samberg, O., W. Schulz, J.-Y. Gerlitz, H. Bering &amp; J. Przybys. (2025). <em>Entstehung und Bedeutung der sozialen Lage im Lebensverlauf.</em> Research report for the Seventh Poverty and Wealth Report of the German Federal Government, Federal Ministry of Labour and Social Affairs (BMAS).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band ruled" id="teaching">
+  <div class="wrap">
+    <h2>Teaching</h2>
+    <p class="lead">I teach sociology of social structure and social inequality at the University of Bremen and in the doctoral programme of the Bremen International Graduate School of Social Sciences (BIGSSS). Since 2020 I have coordinated the large introductory lecture modules on social structure, each with about 220 students, together with their accompanying seminars. My seminars connect teaching to my research on gender inequalities, labour markets and careers, and sociogenomics.</p>
+    <div class="media">
+      <div>
+        <h3>Lectures</h3>
+        <dl class="cv" id="lect"></dl>
+      </div>
+      <div>
+        <h3>Seminars and colloquia</h3>
+        <dl class="cv" id="sem"></dl>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -209,7 +262,7 @@ const PROJ=[
  {t:"GEN-AI: Shaping Gender Equality in the Age of AI",s:2026,e:2030,f:"DIFIS-SOFO joint project",
   c:"Artificial intelligence is changing which tasks and skills employers ask for. Whether women and men gain or lose from this shift depends on how AI-related work is distributed across occupations. AI can create new gender inequalities, for example in access to AI-related jobs and skills, and these inequalities need to be addressed by social policy.",
   d:"The Bremen project analyses several million job advertisements to measure which AI-related tasks and skills employers demand and how this demand is shaped by occupational and gender structures. Partners in Oldenburg and at the Federal Institute for Population Research (BiB) study the consequences for households and social policy.",
-  p:[["Wiebke Schulz","Principal investigator, head of the Bremen project",1],["Dr. Marco Seegers","Researcher",1],["Diego Strassmann","Researcher",1],["Gundula Zoch","Principal investigator, University of Oldenburg"],["Mathias Huebener","Principal investigator, BiB"]]},
+  p:[["Wiebke Schulz","Principal investigator, head of the Bremen project",1],["Marco Seegers","Postdoctoral researcher",1],["Diego Strassmann","Researcher",1],["Gundula Zoch","Principal investigator, University of Oldenburg"],["Mathias Huebener","Principal investigator, BiB"]]},
  {t:"Immigrant Social Rights",s:2026,e:2030,f:"DFG Collaborative Research Centre 1342 Global Dynamics of Social Policy, subproject B04",
   c:"Access to social rights is a key way in which states include or exclude immigrants. The project is part of a long-running research centre on the global development of social policy.",
   d:"The subproject studies how inclusion in and exclusion from social rights shape migrants' life chances and lived experiences.",
@@ -221,7 +274,7 @@ const PROJ=[
  {t:"Social Contexts and Genetic Potentials",s:2023,e:2026,f:"DFG Research Grant",
   c:"Children's development depends on both their family and social environment and their genetic make-up. Genetically informed data now make it possible to study how the two interact.",
   d:"The project investigates how social contexts and genetic potentials jointly shape cognitive, social-emotional and educational development in the early life course.",
-  p:[["Wiebke Schulz","Principal investigator",1],["Dr. Henriette Bering","Postdoctoral researcher",1],["Christoph Spörlein","Co-principal investigator"]]}
+  p:[["Wiebke Schulz","Principal investigator",1],["Henriette Bering","Postdoctoral researcher",1],["Christoph Spörlein","Co-principal investigator"]]}
 ];
 const PAST=[
  {t:"Soziale Mobilität: Lebensverlaufs- und Kohortenanalysen",y:"2023",f:"Federal Ministry of Labour and Social Affairs (BMAS)",d:"Life course and cohort analyses of social mobility for the Seventh Poverty and Wealth Report of the German Federal Government. With Olaf Groh-Samberg."},
@@ -278,6 +331,8 @@ const EDU=[
  ["2004–2005","Erasmus student, University of Liverpool"],
  ["2002–2004","Undergraduate studies in Sociology, University of Bremen"]];
 const SVC=[
+ ["since 2026","Co-spokesperson of SOCIUM Research Center on Inequality and Social Policy, University of Bremen (with Sebastian Ferler)"],
+ ["since 2026","Member of the Equal Opportunities Committee (EOC), Collaborative Research Centre 1342 Global Dynamics of Social Policy"],
  ["since 2023","Elected board member, Section Soziale Ungleichheit und Sozialstrukturanalyse, German Sociological Association (DGS)"],
  ["2022","Lead organiser, ECSR Thematic Conference Technological Change, Digitalization and Life Course Inequalities (with Heike Solga)"],
  ["2019–2020","Deputy spokesperson, Academic Council, WZB"]];
@@ -287,7 +342,18 @@ const AWD=[
  ["2022","Invest Fellowship, University of Turku"],
  ["2015","Bielefeld University Young Researchers' Fund"],
  ["2009–2012","ICPSR Summer School Grant and Travel Grants"]];
+const LECT=[
+ ["2023–2025","Theorie und Empirie sozialstrukturellen Wandels, module coordinator (≈ 220 students per year)"],
+ ["2020/21","Einführung in die Sozialstruktur, module coordinator (≈ 220 students)"]];
+const SEM=[
+ ["2024/25","Gender Inequalities Across the Life Course"],
+ ["2024/25","Sociology, Genetics and the Coming of Age of Sociogenomics (block seminar, with Henriette Bering)"],
+ ["2024/25","Labor Markets, Occupations and Careers"],
+ ["2023","Doctoral Colloquium, BIGSSS"],
+ ["2020, 2023","Berufsmobilität im Lebensverlauf (online seminar), General Studies"],
+ ["2020–2025","Accompanying seminars for the introductory lectures on social structure"]];
 const TALKS=[
+ ["2026","Panel contribution on AI and gender inequality, WSI Herbstforum „Klassenfragen: Struktur, Bewusstsein, Mobilisierung“, Hans-Böckler-Stiftung"],
  ["2026","Speaker Series Computational Social Science and Sociology, FAU Erlangen-Nürnberg"],
  ["2025","Seminar, Federal Institute for Vocational Education and Training (BIBB)"],
  ["2024","Keynote, PhD Workshop, GovPet Leading House, University of St. Gallen"],
@@ -297,7 +363,7 @@ const TALKS=[
 
 /* ===== Rendering ===== */
 const $=id=>document.getElementById(id);
-$("plist").innerHTML=PROJ.map(p=>`<article class="proj"><div><div class="meta">${p.s}–${p.e} · ${p.f}</div><h3>${p.t}</h3><p><span class="lbl">Context.</span> ${p.c}</p><p><span class="lbl">Research.</span> ${p.d}</p></div>
+$("plist").innerHTML=PROJ.map(p=>`<article class="proj"><div><div class="meta">${p.s}–${p.e} · ${p.f}</div><h3>${p.t}</h3><p>${p.c} ${p.d}</p></div>
   <ul class="who" aria-label="People">${p.p.map(([n,r,b])=>`<li>${n}${b?` <span class="hb">Bremen</span>`:""}<small>${r}</small></li>`).join("")}</ul></article>`).join("");
 $("past").innerHTML=PAST.map(p=>`<div><div class="meta" style="font-size:14px;color:var(--mute)">${p.y} · ${p.f}</div><h3>${p.t}</h3><p>${p.d}</p></div>`).join("");
 
@@ -320,7 +386,7 @@ for(const b of document.querySelectorAll(".chip")){
 drawPubs();
 
 const dl=(id,arr)=>{$(id).innerHTML=arr.map(([d,t])=>`<dt>${d}</dt><dd>${t}</dd>`).join("")};
-dl("pos",POS);dl("edu",EDU);dl("svc",SVC);dl("awd",AWD);dl("talks",TALKS);
+dl("pos",POS);dl("edu",EDU);dl("svc",SVC);dl("awd",AWD);dl("talks",TALKS);dl("lect",LECT);dl("sem",SEM);
 }
 </script>
 </body>
