@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wiebke Schulz</title>
+<meta name="description" content="Wiebke Schulz, Professor of Sociology of Inequality and Social Structure Analysis, SOCIUM, University of Bremen. Publications, research projects and funding.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: an academic homepage, calm and exact
+   IDEA a journal offprint: ruled columns, a table of contents, references set like a bibliography
+   PICTURE the funding record drawn as a timeline at true time scale, 2009 to 2030
+   COLOUR white ground, ink #14161a, deep teal #0b5d63, rule grey; night #0d1416
+   TYPE Libre Caslon Text for names and headings + Inter for text
+   LAYOUT name and intro across the top, timeline full width beneath; sections as ruled bands */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e7ecec);--mute:light-dark(#5a6266,#9fb0b2);--rule:light-dark(#d9dddf,#26363a);--teal:light-dark(#0b5d63,#5fc2c9);--tint:light-dark(#eef5f5,#132126);--bar2:light-dark(#9cc7ca,#2f6c71)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Libre Caslon Text",Georgia,serif;font-weight:400;letter-spacing:-.02em;line-height:1.1;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.4vw,38px);margin-bottom:24px}
+a{color:var(--teal);text-underline-offset:3px}
+.band{padding-block:clamp(32px,4.5vw,64px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1140px;margin:0 auto}
+.ruled{border-top:1px solid var(--rule)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--rule)}
+.top .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);max-width:calc(1140px + 10vw)}
+.brand{font-family:"Libre Caslon Text",Georgia,serif;font-size:19px;color:var(--ink);text-decoration:none;white-space:nowrap}
+.nav{display:flex;gap:4px 18px;overflow-x:auto;margin-left:auto;scrollbar-width:none}
+.nav a{flex:none;color:var(--mute);text-decoration:none;font-size:15px;padding:8px 0}
+.nav a:hover,.nav a:focus-visible{color:var(--teal)}
+@media(max-width:700px){.top .wrap{flex-direction:column;align-items:flex-start;gap:0}.nav{margin-left:0;width:100%}}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#about">Wiebke Schulz</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#publications">Publications</a>
+      <a href="#cv">CV</a>
+      <a href="#group">Research group</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.hero{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
+.photo{width:clamp(150px,22vw,250px);aspect-ratio:4/5;border-radius:6px;background:var(--tint);overflow:hidden;margin:0}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.hero h1{font-size:clamp(38px,5.6vw,60px)}
+.role{font-size:18px;color:var(--mute);margin:12px 0 18px;max-width:62ch}
+.intro{max-width:68ch;margin:0}
+@media(max-width:600px){.hero{grid-template-columns:1fr}}
+</style>
+<section class="band" id="about">
+  <div class="wrap hero">
+    <figure class="photo"><img src="img/portrait.jpg" alt="Portrait of Wiebke Schulz" width="640" height="800"></figure>
+    <div>
+      <h1>Wiebke Schulz</h1>
+      <p class="role">Assistant Professor (Junior Professor) of Sociology of Inequality and Social Structure Analysis, SOCIUM Research Center on Inequality and Social Policy, University of Bremen</p>
+      <p class="intro">I study how social inequality is produced in work, occupations and families across the life course. My research covers gender and class inequalities in the labour market, job tasks and the division of labour, technological change and artificial intelligence, and the interplay of social background and genetic propensities in education. I work with longitudinal survey data, historical records and computational methods, including natural language processing of job advertisements.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.pgroup{font-size:15px;color:var(--mute);margin:8px 0 0;padding-bottom:8px;border-bottom:1px solid var(--rule)}
+.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,15em);gap:12px 48px;padding:24px 0;border-bottom:1px solid var(--rule)}
+.proj h3{font-size:clamp(21px,2.2vw,25px);margin:4px 0 12px}
+.proj .meta{font-size:14px;color:var(--mute)}
+.proj p{margin:0 0 10px;max-width:68ch}
+.proj .lbl{font-weight:600}
+.who{font-size:15px;margin:0;padding:0;list-style:none;border-left:3px solid var(--teal);padding-left:14px;align-self:start;margin-top:28px}
+.who li{margin-bottom:6px;line-height:1.4}
+.who small{display:block;color:var(--mute);font-size:13px}
+.hb{display:inline-block;font-size:12px;line-height:1.5;padding:0 7px;border-radius:9px;background:var(--tint);color:var(--teal);vertical-align:1px;white-space:nowrap}
+.past{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22em),1fr));gap:20px 40px;margin-top:16px}
+.past h3{font-size:19px;margin:4px 0 6px}
+.past p{margin:0;font-size:15.5px}
+@media(max-width:700px){.proj{grid-template-columns:1fr}.who{margin-top:0}}
+</style>
+<section class="band ruled" id="projects">
+  <div class="wrap">
+    <h2>Research projects</h2>
+    <p class="pgroup">Current projects</p>
+    <div id="plist"></div>
+    <p class="pgroup" style="margin-top:40px">Completed projects</p>
+    <div class="past" id="past"></div>
+  </div>
+</section>
+
+<style>
+.ptools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:8px}
+.ptools input{font:16px Inter,sans-serif;padding:10px 12px;border:1px solid var(--rule);border-radius:6px;background:var(--bg);color:var(--ink);width:min(100%,22em);min-height:44px}
+.ptools input:focus-visible{outline:2px solid var(--teal);outline-offset:1px}
+.chip{font:15px Inter,sans-serif;min-height:44px;padding:0 14px;border:1px solid var(--rule);border-radius:22px;background:var(--bg);color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:var(--bg)}
+.chip:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.yr{display:grid;grid-template-columns:5em minmax(0,1fr);gap:0 24px;border-top:1px solid var(--rule);padding-top:14px;margin-top:14px}
+.yr>h3{font-size:22px;color:var(--teal)}
+.ref{margin:0 0 14px;padding-left:1.4em;text-indent:-1.4em;max-width:78ch}
+.ref .me{font-weight:600}
+.ref em{font-style:italic}
+.ref a{color:var(--ink);text-decoration-color:var(--teal)}
+.ref a:hover{color:var(--teal)}
+.ref .doi{color:var(--teal);font-size:14px;text-decoration:none;overflow-wrap:anywhere}
+.tag{display:inline-block;text-indent:0;font-size:12.5px;color:var(--mute);border:1px solid var(--rule);border-radius:10px;padding:0 8px;margin-left:6px;white-space:nowrap}
+.none{color:var(--mute)}
+@media(max-width:600px){.yr{grid-template-columns:1fr}.yr>h3{margin-bottom:8px}}
+</style>
+<section class="band ruled" id="publications">
+  <div class="wrap">
+    <h2>Publications</h2>
+    <div class="ptools">
+      <input id="q" type="search" placeholder="Search title, co-author, journal" aria-label="Search publications">
+      <button class="chip" data-k="all" aria-pressed="true">All</button>
+      <button class="chip" data-k="peer" aria-pressed="false">Peer-reviewed</button>
+      <button class="chip" data-k="other" aria-pressed="false">Other &amp; reports</button>
+      <button class="chip" data-k="data" aria-pressed="false">Data</button>
+    </div>
+    <div id="pubs"></div>
+  </div>
+</section>
+
+<style>
+.cvgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,26em),1fr));gap:12px 56px}
+.cvgrid h3{font-size:21px;margin:18px 0 10px}
+.cv{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:4px 16px;margin:0 0 12px;font-size:15.5px}
+.cv dt{color:var(--mute);font-variant-numeric:tabular-nums;white-space:nowrap}
+.cv dd{margin:0}
+</style>
+<section class="band ruled" id="cv">
+  <div class="wrap">
+    <h2>Curriculum vitae</h2>
+    <div class="cvgrid">
+      <div>
+        <h3>Positions</h3>
+        <dl class="cv" id="pos"></dl>
+        <h3>Education</h3>
+        <dl class="cv" id="edu"></dl>
+      </div>
+      <div>
+        <h3>Service</h3>
+        <dl class="cv" id="svc"></dl>
+        <h3>Awards and fellowships</h3>
+        <dl class="cv" id="awd"></dl>
+        <h3>Selected invited talks</h3>
+        <dl class="cv" id="talks"></dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,26em),1fr));gap:24px 56px}
+.two p{margin:0 0 12px;max-width:68ch}
+.gphoto{margin:0 auto 36px}
+.gphoto figcaption{font-size:14px;color:var(--mute);margin-top:10px}
+.gphoto img{width:100%;height:auto;display:block;border-radius:6px}
+.contact{background:var(--teal);color:var(--bg)}
+.contact h2{color:var(--bg)}
+.contact a{color:var(--bg)}
+.contact address{font-style:normal;line-height:1.7}
+footer{padding:20px max(5vw,16px);font-size:13.5px;color:var(--mute)}
+</style>
+<section class="band ruled" id="group">
+  <figure class="wrap gphoto"><img src="img/group.jpg" alt="The research group Social Inequality and Social Structure Analysis at the University of Bremen" width="1600" height="1102" loading="lazy"><figcaption>From left: Marco Seegers, Wiebke Schulz, Henriette Bering, Samera Bartsch, Diego Strassmann, Edda Boehning</figcaption></figure>
+  <div class="wrap two">
+    <div>
+      <h2>Research group</h2>
+      <p>I head the research group Social Inequality and Social Structure Analysis at SOCIUM, University of Bremen, with doctoral and postdoctoral researchers working on job tasks and technological change, gender inequalities in the age of AI, and genetically informed studies of educational inequality.</p>
+    </div>
+    <div>
+      <h2>Memberships</h2>
+      <p>European Association for Population Studies (Group Child &amp; Adolescent Development); German Sociological Association (Sections Family Sociology and Social Stratification and Inequality); ISA RC28 on Social Stratification and Mobility; Social Science History Association; Population Association of America.</p>
+      <p>Reviewer for, among others, <em>American Sociological Review</em>, <em>American Journal of Sociology</em>, <em>European Sociological Review</em>, <em>Journal of Marriage and Family</em>, and for DFG and NWO.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap two">
+    <h2>Contact</h2>
+    <address>
+      Prof. Dr. Wiebke Schulz<br>
+      SOCIUM Research Center on Inequality and Social Policy<br>
+      University of Bremen, Mary-Somerville-Straße 9, 28359 Bremen, Germany<br>
+      <a href="mailto:wschulz@uni-bremen.de">wschulz@uni-bremen.de</a>
+    </address>
+  </div>
+</section>
+<footer><div class="wrap">© 2026 Wiebke Schulz · Last updated December 2026</div></footer>
+
+<script>
+{
+/* ===== Data: edit these lists to update the website ===== */
+const PROJ=[
+ {t:"GEN-AI: Shaping Gender Equality in the Age of AI",s:2026,e:2030,f:"DIFIS-SOFO joint project",
+  c:"Artificial intelligence is changing which tasks and skills employers ask for. Whether women and men gain or lose from this shift depends on how AI-related work is distributed across occupations. AI can create new gender inequalities, for example in access to AI-related jobs and skills, and these inequalities need to be addressed by social policy.",
+  d:"The Bremen project analyses several million job advertisements to measure which AI-related tasks and skills employers demand and how this demand is shaped by occupational and gender structures. Partners in Oldenburg and at the Federal Institute for Population Research (BiB) study the consequences for households and social policy.",
+  p:[["Wiebke Schulz","Principal investigator, head of the Bremen project",1],["Dr. Marco Seegers","Researcher",1],["Diego Strassmann","Researcher",1],["Gundula Zoch","Principal investigator, University of Oldenburg"],["Mathias Huebener","Principal investigator, BiB"]]},
+ {t:"Immigrant Social Rights",s:2026,e:2030,f:"DFG Collaborative Research Centre 1342 Global Dynamics of Social Policy, subproject B04",
+  c:"Access to social rights is a key way in which states include or exclude immigrants. The project is part of a long-running research centre on the global development of social policy.",
+  d:"The subproject studies how inclusion in and exclusion from social rights shape migrants' life chances and lived experiences.",
+  p:[["Wiebke Schulz","Co-principal investigator",1],["Samera Bartsch","Researcher",1],["Friederike Römer","Co-principal investigator"]]},
+ {t:"Milieukonflikte und gesellschaftlicher Zusammenhalt",s:2024,e:2027,f:"Research Institute Social Cohesion (FGZ), funded by BMBF, second phase",
+  c:"Debates about social cohesion often turn on conflicts between social milieus. The FGZ brings together universities and research institutes across Germany to study social cohesion.",
+  d:"The Bremen project examines how conflicts between social milieus arise and what they mean for cohesion in German society.",
+  p:[["Wiebke Schulz","Co-principal investigator"],["Olaf Groh-Samberg","Co-principal investigator"],["Patrick Sachweh","Co-principal investigator"],["Thomas Kern","Co-principal investigator"]]},
+ {t:"Social Contexts and Genetic Potentials",s:2023,e:2026,f:"DFG Research Grant",
+  c:"Children's development depends on both their family and social environment and their genetic make-up. Genetically informed data now make it possible to study how the two interact.",
+  d:"The project investigates how social contexts and genetic potentials jointly shape cognitive, social-emotional and educational development in the early life course.",
+  p:[["Wiebke Schulz","Principal investigator",1],["Dr. Henriette Bering","Postdoctoral researcher",1],["Christoph Spörlein","Co-principal investigator"]]}
+];
+const PAST=[
+ {t:"Soziale Mobilität: Lebensverlaufs- und Kohortenanalysen",y:"2023",f:"Federal Ministry of Labour and Social Affairs (BMAS)",d:"Life course and cohort analyses of social mobility for the Seventh Poverty and Wealth Report of the German Federal Government. With Olaf Groh-Samberg."},
+ {t:"Careers in Context",y:"2009–2013",f:"NWO Open Competition",d:"Occupational careers of men and women in the Netherlands during modernisation. With Ineke Maas and Marco H. D. van Leeuwen."},
+ {t:"Skill Formation over the Life Course",y:"2011",f:"Institutions Programme, Utrecht University",d:"Skill formation and its consequences across the life course."}
+];
+
+/* k: peer = peer-reviewed, other = other publications & reports, data = data files & methods reports */
+const PUBS=[
+ {y:2026,k:"peer",a:"Schulz, W., J. Binnewitt, T. Wiesner & S. Winnige",t:"Making job tasks measurable in job ads: An iterative qualitative–computational workflow based on natural language processing",j:"In N. Grigoropoulou, B. Hollstein & M. L. Small (eds.), The Role of Qualitative Methods in the Data Revolution. Oxford University Press",x:"forthcoming"},
+ {y:2026,k:"peer",a:"Schulz, W. & P. M. Lersch",t:"Social origin, the class ceiling in earnings, and job task segregation: Evidence from Germany",j:"Social Science Research",v:"139: 103406",d:"10.1016/j.ssresearch.2026.103406"},
+ {y:2026,k:"peer",a:"Schulz, W., I. Maas & M. van Leeuwen",t:"Socio-economic advancement and long-term trends in the gender gap in early career occupational status in France 1860–1960",j:"Sociological Science",v:"13: 332–361",d:"10.15195/v13.a15"},
+ {y:2025,k:"peer",a:"Schulz, W. & G. Zoch",t:"The job task penalty for motherhood",j:"Journal of Marriage and Family",v:"88: 697–708",d:"10.1111/jomf.70046"},
+ {y:2025,k:"other",a:"Groh-Samberg, O., W. Schulz, J.-Y. Gerlitz, H. Bering & J. Przybys",t:"Entstehung und Bedeutung der sozialen Lage im Lebensverlauf",j:"Bonn: Bundesministerium für Arbeit und Soziales"},
+ {y:2024,k:"peer",a:"Bering, H. & W. Schulz",t:"Can sports and music level the playing field? Adolescents' extracurricular activities and the reproduction of social inequalities in cognitive skills",j:"Research in Social Stratification and Mobility",v:"90: 100895",d:"10.1016/j.rssm.2024.100895",x:"BIGSSS Best Paper Award"},
+ {y:2023,k:"peer",a:"Schulz, W., H. Solga & R. Pollak",t:"Vocational education, tertiary education, and skill use across career stages",j:"European Sociological Review",v:"39(5): 741–758",d:"10.1093/esr/jcac074"},
+ {y:2023,k:"other",a:"Schulz, W.",t:"Differential educational consequences of parental separation in West Germany",j:"N-IUSSP",u:"https://www.niussp.org/education-work-economy/differential-educational-consequences-of-parental-separation-in-west-germany/"},
+ {y:2022,k:"peer",a:"Schulz, W.",t:"Do the consequences of parental separation for children's educational success vary by parental education? The role of educational thresholds",j:"Demographic Research",v:"47: 883–918",d:"10.4054/DemRes.2022.47.28"},
+ {y:2020,k:"peer",a:"Lersch, P. M., W. Schulz & G. Leckie",t:"The variability of occupational attainment: How prestige trajectories diversified within birth cohorts over the twentieth century",j:"American Sociological Review",v:"85(6): 1084–1116",d:"10.1177/0003122420966324"},
+ {y:2020,k:"peer",a:"Stienstra, K., A. Knigge, I. Maas & W. Schulz",t:"Resource compensation or multiplication? The interplay between cognitive ability and social origin in explaining educational attainment",j:"European Sociological Review",v:"37(2): 186–200",d:"10.1093/esr/jcaa054"},
+ {y:2020,k:"peer",a:"Mönkediek, B., W. Schulz, H. Eichhorn & M. Diewald",t:"Is there something special about twin families? A comparison of parenting styles in twin and non-twin families",j:"Social Science Research",v:"90: 102441",d:"10.1016/j.ssresearch.2020.102441"},
+ {y:2019,k:"data",a:"Diewald, M. et al.",t:"TwinLife. ZA6701 data file version 3.0.0",j:"GESIS Data Archive, Cologne",d:"10.4232/1.13208"},
+ {y:2017,k:"peer",a:"Schulz, W., R. Schunck, M. Diewald & W. Johnson",t:"Pathways of intergenerational transmission of advantages during adolescence: Social background, cognitive ability, and educational attainment",j:"Journal of Youth and Adolescence",v:"46(10): 2194–2214",d:"10.1007/s10964-017-0718-0"},
+ {y:2017,k:"data",a:"Brix, J., M. Pupeter, A. Rysina et al.",t:"A longitudinal twin family study of the life course and individual development (TwinLife): Data collection and instruments of wave 1 face-to-face interviews",j:"TwinLife Technical Report Series 05, Bielefeld"},
+ {y:2016,k:"peer",a:"Hahn, E., J. Gottschling, … W. Schulz & F. M. Spinath",t:"What drives the development of social inequality over the life course? The German TwinLife study",j:"Twin Research and Human Genetics",v:"19(6): 659–672",d:"10.1017/thg.2016.76"},
+ {y:2016,k:"data",a:"Diewald, M. et al.",t:"TwinLife. ZA6701 data file version 1.0.0",j:"GESIS Data Archive, Cologne",d:"10.4232/1.12665"},
+ {y:2015,k:"peer",a:"Schulz, W.",t:"Occupational career attainment of single women during modernization: The logic of industrialism thesis revisited",j:"European Societies",v:"17(4): 467–491",d:"10.1080/14616696.2015.1072228"},
+ {y:2015,k:"peer",a:"Schulz, W., I. Maas & M. van Leeuwen",t:"Occupational career attainment during modernization: A study of Dutch men in 841 municipalities between 1865 and 1928",j:"Acta Sociologica",v:"58(1): 5–24",d:"10.1177/0001699314565795"},
+ {y:2015,k:"peer",a:"Diewald, M., W. Schulz, T. Baier & R. Schunck",t:"Status attainment and social mobility: How can genetics contribute to an understanding of their causes?",j:"Kölner Zeitschrift für Soziologie und Sozialpsychologie",v:"67, Suppl. 1: 371–395",d:"10.1007/s11577-015-0317-6"},
+ {y:2015,k:"peer",a:"Diewald, M., W. Schulz & T. Baier",t:"Intergenerational downward mobility in educational attainment and occupational careers in West Germany in the twentieth century",j:"European Sociological Review",v:"31(2): 172–183",d:"10.1093/esr/jcv010"},
+ {y:2015,k:"other",a:"Schulz, W.",t:"Book review of Peter Scholliers, Geschiedenis van de ongelijkheid",j:"Low Countries Journal of Social and Economic History",v:"12(3): 122",d:"10.18352/tseg.81"},
+ {y:2014,k:"peer",a:"Schulz, W., I. Maas & M. van Leeuwen",t:"When women disappear from the labour market: Occupational status of Dutch women at marriage in a modernizing society, 1865–1922",j:"The History of the Family",v:"19(4): 426–446",d:"10.1080/1081602X.2014.955516"},
+ {y:2014,k:"peer",a:"Schulz, W., I. Maas & M. van Leeuwen",t:"Employer's choice: Selection through job advertisements in the nineteenth and twentieth centuries",j:"Research in Social Stratification and Mobility",v:"36: 49–68",d:"10.1016/j.rssm.2014.01.003"},
+ {y:2013,k:"other",a:"Schulz, W.",t:"Careers of men and women in the 19th and 20th centuries",j:"ICS dissertation, Utrecht University",x:"PhD thesis"},
+ {y:2012,k:"peer",a:"Schulz, W. & I. Maas",t:"Studying career success: The role of resources and norms for occupational status attainment in the Netherlands, 1865–1940",j:"European Sociological Review",v:"28(2): 220–240",d:"10.1093/esr/jcq060"},
+ {y:2012,k:"other",a:"Schulz, W.",t:"De rol van sociale achtergrond in de carrière van mannen in Nederland, 1865–1940",j:"In B. Völker (ed.), Over gaten, bruggen en witte paters. Amsterdam: Rozenberg"},
+ {y:2012,k:"data",a:"Knigge, A., W. Schulz & R. L. Zijdeman",t:"Historical International Standardized Community Indicators: Netherlands codebook",j:"Utrecht University"},
+ {y:2010,k:"peer",a:"Schulz, W. & I. Maas",t:"Studying historical occupational careers with multilevel growth models",j:"Demographic Research",v:"23(24): 669–696",d:"10.4054/DemRes.2010.23.24"}
+];
+
+
+const POS=[
+ ["since 2020","Assistant Professor (Junior Professor) of Sociology of Inequality and Social Structure Analysis and head of the research group, SOCIUM, University of Bremen. Positive interim evaluation 2023"],
+ ["2018–2020","Senior Researcher, Project Group National Educational Panel Study: Vocational Training and Lifelong Learning, WZB Berlin Social Science Center"],
+ ["2016–2018","Senior Researcher & Lecturer (Akademische Rätin a. Z.), Chair Social Structure and Social Inequality, Bielefeld University; research affiliate TwinLife"],
+ ["2013–2016","Senior Research Fellow, TwinLife project, Bielefeld University / SOEP, DIW Berlin"],
+ ["2015–2017","Research Fellow, Center for Interdisciplinary Research (ZiF), Bielefeld: Genetic and Social Causes of Life Chances"],
+ ["2011–2013","Affiliated Research Fellow, ERC project Towards Open Societies, Utrecht University"],
+ ["2010","Visiting Scholar, Center for Demography and Ecology, University of Wisconsin–Madison"],
+ ["2007–2013","Doctoral Researcher, ICS / Utrecht University"]];
+const EDU=[
+ ["2013","PhD in Sociology, Utrecht University / ICS. Promoters: Ineke Maas, Marco H. D. van Leeuwen, Henk Flap"],
+ ["2005–2007","MSc Sociology and Social Research, Utrecht University / ICS"],
+ ["2004–2005","Erasmus student, University of Liverpool"],
+ ["2002–2004","Undergraduate studies in Sociology, University of Bremen"]];
+const SVC=[
+ ["since 2023","Elected board member, Section Soziale Ungleichheit und Sozialstrukturanalyse, German Sociological Association (DGS)"],
+ ["2022","Lead organiser, ECSR Thematic Conference Technological Change, Digitalization and Life Course Inequalities (with Heike Solga)"],
+ ["2019–2020","Deputy spokesperson, Academic Council, WZB"]];
+const AWD=[
+ ["2024","BIGSSS Best Paper Award (with Henriette Bering)"],
+ ["2023","Seeding Grant, Data Science Center, University of Bremen"],
+ ["2022","Invest Fellowship, University of Turku"],
+ ["2015","Bielefeld University Young Researchers' Fund"],
+ ["2009–2012","ICPSR Summer School Grant and Travel Grants"]];
+const TALKS=[
+ ["2026","Speaker Series Computational Social Science and Sociology, FAU Erlangen-Nürnberg"],
+ ["2025","Seminar, Federal Institute for Vocational Education and Training (BIBB)"],
+ ["2024","Keynote, PhD Workshop, GovPet Leading House, University of St. Gallen"],
+ ["2023","Centre for Economic Demography, Lund University; SOFI, Stockholm"],
+ ["2021","Research Colloquium in Analytical Sociology, LMU Munich"],
+ ["2011","Population History Seminar, MPIDR Rostock"]];
+
+/* ===== Rendering ===== */
+const $=id=>document.getElementById(id);
+$("plist").innerHTML=PROJ.map(p=>`<article class="proj"><div><div class="meta">${p.s}–${p.e} · ${p.f}</div><h3>${p.t}</h3><p><span class="lbl">Context.</span> ${p.c}</p><p><span class="lbl">Research.</span> ${p.d}</p></div>
+  <ul class="who" aria-label="People">${p.p.map(([n,r,b])=>`<li>${n}${b?` <span class="hb">Bremen</span>`:""}<small>${r}</small></li>`).join("")}</ul></article>`).join("");
+$("past").innerHTML=PAST.map(p=>`<div><div class="meta" style="font-size:14px;color:var(--mute)">${p.y} · ${p.f}</div><h3>${p.t}</h3><p>${p.d}</p></div>`).join("");
+
+let kind="all";
+const fmt=p=>{
+  const a=p.a.replace(/(Schulz, W\.|W\. Schulz)/,"<span class='me'>$1</span>");
+  const url=p.d?"https://doi.org/"+p.d:p.u;
+  const t=url?`<a href="${url}">${p.t}</a>`:p.t;
+  return `<p class="ref">${a} (${p.y}). ${t}. <em>${p.j}</em>${p.v?", "+p.v:""}.${p.d?` <a class="doi" href="${url}">doi:${p.d}</a>`:""}${p.x?`<span class="tag">${p.x}</span>`:""}</p>`};
+const drawPubs=()=>{
+  const q=$("q").value.trim().toLowerCase();
+  const list=PUBS.filter(p=>(kind==="all"||p.k===kind)&&(!q||(p.a+" "+p.t+" "+p.j+" "+p.y).toLowerCase().includes(q)));
+  const years=[...new Set(list.map(p=>p.y))];
+  $("pubs").innerHTML=years.length?years.map(y=>`<div class="yr"><h3>${y}</h3><div>${list.filter(p=>p.y===y).map(fmt).join("")}</div></div>`).join(""):`<p class="none">No publications match this search.</p>`;
+};
+$("q").addEventListener("input",drawPubs);
+for(const b of document.querySelectorAll(".chip")){
+  b.addEventListener("click",()=>{kind=b.dataset.k;for(const c of document.querySelectorAll(".chip"))c.setAttribute("aria-pressed",c===b);drawPubs()});
+}
+drawPubs();
+
+const dl=(id,arr)=>{$(id).innerHTML=arr.map(([d,t])=>`<dt>${d}</dt><dd>${t}</dd>`).join("")};
+dl("pos",POS);dl("edu",EDU);dl("svc",SVC);dl("awd",AWD);dl("talks",TALKS);
+}
+</script>
+</body>
+</html>
