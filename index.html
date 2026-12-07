@@ -67,8 +67,9 @@ a{color:var(--teal);text-underline-offset:3px}
 
 <style>
 .hero{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
-.photo{width:clamp(150px,22vw,250px);aspect-ratio:4/5;border-radius:6px;background:var(--tint);overflow:hidden;margin:0}
-.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.photo{width:clamp(150px,22vw,250px);margin:0}
+.credit{font-size:13px;color:var(--mute);margin-top:6px;line-height:1.3}
+.photo img{width:100%;aspect-ratio:4/5;height:auto;object-fit:cover;display:block;border-radius:6px;background:var(--tint)}
 .hero h1{font-size:clamp(38px,5.6vw,60px)}
 .role{font-size:18px;color:var(--mute);margin:12px 0 18px;max-width:62ch}
 .intro{max-width:68ch;margin:0}
@@ -76,7 +77,7 @@ a{color:var(--teal);text-underline-offset:3px}
 </style>
 <section class="band" id="about">
   <div class="wrap hero">
-    <figure class="photo"><img src="img/portrait.jpg" alt="Portrait of Wiebke Schulz" width="640" height="800"></figure>
+    <figure class="photo"><img src="img/portrait.jpg" alt="Portrait of Wiebke Schulz" width="640" height="800"><figcaption class="credit">© Maximilian Hohmann/Universität Bremen</figcaption></figure>
     <div>
       <h1>Wiebke Schulz</h1>
       <p class="role">Assistant Professor (Junior Professor) of Sociology of Inequality and Social Structure Analysis, SOCIUM Research Center on Inequality and Social Policy, University of Bremen. Co-spokesperson of SOCIUM since 2026.</p>
@@ -237,7 +238,7 @@ a{color:var(--teal);text-underline-offset:3px}
 footer{padding:20px max(5vw,16px);font-size:13.5px;color:var(--mute)}
 </style>
 <section class="band ruled" id="group">
-  <figure class="wrap gphoto"><img src="img/group.jpg" alt="The research group Social Inequality and Social Structure Analysis at the University of Bremen" width="1600" height="1102" loading="lazy"><figcaption>From left: Marco Seegers, Wiebke Schulz, Henriette Bering, Samera Bartsch, Diego Strassmann, Edda Boehning</figcaption></figure>
+  <figure class="wrap gphoto"><img src="img/group.jpg" alt="The research group Social Inequality and Social Structure Analysis at the University of Bremen" width="1600" height="1102" loading="lazy"><figcaption>From left: Marco Seegers, Wiebke Schulz, Henriette Bering, Samera Bartsch, Diego Strassmann, Edda Boehning. Photo: © Maximilian Hohmann/Universität Bremen</figcaption></figure>
   <div class="wrap two">
     <div>
       <h2>Research group</h2>
@@ -262,7 +263,7 @@ footer{padding:20px max(5vw,16px);font-size:13.5px;color:var(--mute)}
     </address>
   </div>
 </section>
-<footer><div class="wrap">© 2026 Wiebke Schulz · Last updated December 2026</div></footer>
+<footer><div class="wrap">© 2026 Wiebke Schulz · Photos: © Maximilian Hohmann/Universität Bremen · Last updated December 2026</div></footer>
 
 <script>
 {
